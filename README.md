@@ -1,4 +1,4 @@
-# Atithi — QR-Based Restaurant Ordering Experience
+# Atithi - QR-Based Restaurant Ordering Experience
 
 Atithi is a proposed restaurant ordering system designed to let guests browse a menu, customise dishes, place orders, and track progress from their own device. Staff and kitchen views support order handling and table-side assistance.
 
